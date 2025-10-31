@@ -1,0 +1,326 @@
+[
+  {
+    "name": "BMW Alpina Roadster V8",
+    "price": "\u00a3259,950",
+    "year": "2002 (52)",
+    "color": "Titanium Silver",
+    "mileage": "7,169",
+    "image": "/assets/BMWCar/BMWAlpinaRoadsterV8/main.jpg",
+    "slug": "bmw-alpina-roadster-v8",
+    "brand": "BMW",
+    "interior": "Merino Leather & Alcantara",
+    "fuel": "Petrol",
+    "engine": "3.0L I6 TwinPower Turbo",
+    "transmission": "8-Speed M Steptronic",
+    "bodyStyle": "Coupe",
+    "mainImage": "/assets/BMWCar/BMWAlpinaRoadsterV8/main.jpg",
+    "images": [
+      "/assets/BMWCar/BMWAlpinaRoadsterV8/1.jpg",
+      "/assets/BMWCar/BMWAlpinaRoadsterV8/2.jpg",
+      "/assets/BMWCar/BMWAlpinaRoadsterV8/3.jpg",
+      "/assets/BMWCar/BMWAlpinaRoadsterV8/4.jpg",
+      "/assets/BMWCar/BMWAlpinaRoadsterV8/5.jpg",
+      "/assets/BMWCar/BMWAlpinaRoadsterV8/6.jpg",
+      "/assets/BMWCar/BMWAlpinaRoadsterV8/7.jpg",
+      "/assets/BMWCar/BMWAlpinaRoadsterV8/8.jpg",
+      "/assets/BMWCar/BMWAlpinaRoadsterV8/9.jpg",
+      "/assets/BMWCar/BMWAlpinaRoadsterV8/10.jpg"
+    ],
+    "video": "/assets/BMWCar/BMWAlpinaRoadsterV8/video.mp4",
+    "keyInformation": [
+      "Low Mileage M Performance Model",
+      "Finished in Titanium Silver",
+      "1 Owner From New",
+      "BMW Warranty & Service Pack",
+      "UK Supplied",
+      "Limited Edition Performance Model"
+    ],
+    "options": [
+      "M Carbon Exterior Package",
+      "M Adaptive Suspension",
+      "Harman Kardon Surround Sound System",
+      "BMW Laserlights",
+      "Wireless Apple CarPlay & Android Auto",
+      "M Carbon Bucket Seats",
+      "Parking Assistant Plus with 360 View",
+      "Live Cockpit Professional",
+      "M Drive Professional",
+      "Head-Up Display"
+    ],
+    "overview": "BMW M cars represent the cutting edge of performance, precision, and driving excitement. From the exclusive Alpina Roadster to the track-ready M4 CSL, each vehicle blends German engineering with motorsport heritage and luxury refinement.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.9 secs",
+        "BHP": "503 bhp",
+        "Maximum Speed": "180 mph",
+        "Engine Capacity": "2,993 cc"
+      },
+      "dimensions": {
+        "Height": "1,384 mm",
+        "Length": "4,580 mm",
+        "Width": "1,887 mm"
+      },
+      "economy": {
+        "CO2": "239 g/km",
+        "MPG": "27.4"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "EVO",
+        "quote": "BMW\u2019s M cars deliver a harmonious blend of aggression and elegance on every drive."
+      },
+      {
+        "source": "Top Gear",
+        "quote": "The M2 is pure driver engagement \u2014 compact, powerful, and alive with feel."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "M4 CSL is BMW\u2019s most track-capable 4-series ever built. A true icon in the making."
+      }
+    ]
+  },
+  {
+    "name": "BMW M4 CSL",
+    "price": "\u00a3102,950",
+    "year": "2022 (72)",
+    "color": "Frozen Brooklyn Grey Metallic",
+    "mileage": "1,296",
+    "image": "/assets/BMWCar/BMWM4CSL/main.jpg",
+    "slug": "bmw-m4-csl",
+    "brand": "BMW",
+    "interior": "Merino Leather & Alcantara",
+    "fuel": "Petrol",
+    "engine": "3.0L I6 TwinPower Turbo",
+    "transmission": "8-Speed M Steptronic",
+    "bodyStyle": "Coupe",
+    "mainImage": "/assets/BMWCar/BMWM4CSL/main.jpg",
+    "images": [
+      "/assets/BMWCar/BMWM4CSL/1.jpg",
+      "/assets/BMWCar/BMWM4CSL/2.jpg",
+      "/assets/BMWCar/BMWM4CSL/3.jpg",
+      "/assets/BMWCar/BMWM4CSL/4.jpg",
+      "/assets/BMWCar/BMWM4CSL/5.jpg",
+      "/assets/BMWCar/BMWM4CSL/6.jpg",
+      "/assets/BMWCar/BMWM4CSL/7.jpg",
+      "/assets/BMWCar/BMWM4CSL/8.jpg",
+      "/assets/BMWCar/BMWM4CSL/9.jpg",
+      "/assets/BMWCar/BMWM4CSL/10.jpg"
+    ],
+    "video": "/assets/BMWCar/BMWM4CSL/video.mp4",
+    "keyInformation": [
+      "Low Mileage M Performance Model",
+      "Finished in Frozen Brooklyn Grey Metallic",
+      "1 Owner From New",
+      "BMW Warranty & Service Pack",
+      "UK Supplied",
+      "Limited Edition Performance Model"
+    ],
+    "options": [
+      "M Carbon Exterior Package",
+      "M Adaptive Suspension",
+      "Harman Kardon Surround Sound System",
+      "BMW Laserlights",
+      "Wireless Apple CarPlay & Android Auto",
+      "M Carbon Bucket Seats",
+      "Parking Assistant Plus with 360 View",
+      "Live Cockpit Professional",
+      "M Drive Professional",
+      "Head-Up Display"
+    ],
+    "overview": "BMW M cars represent the cutting edge of performance, precision, and driving excitement. From the exclusive Alpina Roadster to the track-ready M4 CSL, each vehicle blends German engineering with motorsport heritage and luxury refinement.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.9 secs",
+        "BHP": "503 bhp",
+        "Maximum Speed": "180 mph",
+        "Engine Capacity": "2,993 cc"
+      },
+      "dimensions": {
+        "Height": "1,384 mm",
+        "Length": "4,580 mm",
+        "Width": "1,887 mm"
+      },
+      "economy": {
+        "CO2": "239 g/km",
+        "MPG": "27.4"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "EVO",
+        "quote": "BMW\u2019s M cars deliver a harmonious blend of aggression and elegance on every drive."
+      },
+      {
+        "source": "Top Gear",
+        "quote": "The M2 is pure driver engagement \u2014 compact, powerful, and alive with feel."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "M4 CSL is BMW\u2019s most track-capable 4-series ever built. A true icon in the making."
+      }
+    ]
+  },
+  {
+    "name": "BMW M5 COMPETITION",
+    "price": "\u00a371,950",
+    "year": "2023 (23)",
+    "color": "Marina Bay Blue Metallic",
+    "mileage": "12,776",
+    "image": "/assets/BMWCar/BMWM5Competition/main.jpg",
+    "slug": "bmw-m5-competition",
+    "brand": "BMW",
+    "interior": "Merino Leather & Alcantara",
+    "fuel": "Petrol",
+    "engine": "4.4L V8 TwinPower Turbo",
+    "transmission": "8-Speed M Steptronic",
+    "bodyStyle": "Coupe",
+    "mainImage": "/assets/BMWCar/BMWM5Competition/main.jpg",
+    "images": [
+      "/assets/BMWCar/BMWM5Competition/1.jpg",
+      "/assets/BMWCar/BMWM5Competition/2.jpg",
+      "/assets/BMWCar/BMWM5Competition/3.jpg",
+      "/assets/BMWCar/BMWM5Competition/4.jpg",
+      "/assets/BMWCar/BMWM5Competition/5.jpg",
+      "/assets/BMWCar/BMWM5Competition/6.jpg",
+      "/assets/BMWCar/BMWM5Competition/7.jpg",
+      "/assets/BMWCar/BMWM5Competition/8.jpg",
+      "/assets/BMWCar/BMWM5Competition/9.jpg",
+      "/assets/BMWCar/BMWM5Competition/10.jpg"
+    ],
+    "video": "/assets/BMWCar/BMWM5Competition/video.mp4",
+    "keyInformation": [
+      "Low Mileage M Performance Model",
+      "Finished in Marina Bay Blue Metallic",
+      "1 Owner From New",
+      "BMW Warranty & Service Pack",
+      "UK Supplied",
+      "Limited Edition Performance Model"
+    ],
+    "options": [
+      "M Carbon Exterior Package",
+      "M Adaptive Suspension",
+      "Harman Kardon Surround Sound System",
+      "BMW Laserlights",
+      "Wireless Apple CarPlay & Android Auto",
+      "M Carbon Bucket Seats",
+      "Parking Assistant Plus with 360 View",
+      "Live Cockpit Professional",
+      "M Drive Professional",
+      "Head-Up Display"
+    ],
+    "overview": "BMW M cars represent the cutting edge of performance, precision, and driving excitement. From the exclusive Alpina Roadster to the track-ready M4 CSL, each vehicle blends German engineering with motorsport heritage and luxury refinement.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.9 secs",
+        "BHP": "503 bhp",
+        "Maximum Speed": "180 mph",
+        "Engine Capacity": "2,993 cc"
+      },
+      "dimensions": {
+        "Height": "1,384 mm",
+        "Length": "4,580 mm",
+        "Width": "1,887 mm"
+      },
+      "economy": {
+        "CO2": "239 g/km",
+        "MPG": "27.4"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "EVO",
+        "quote": "BMW\u2019s M cars deliver a harmonious blend of aggression and elegance on every drive."
+      },
+      {
+        "source": "Top Gear",
+        "quote": "The M2 is pure driver engagement \u2014 compact, powerful, and alive with feel."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "M4 CSL is BMW\u2019s most track-capable 4-series ever built. A true icon in the making."
+      }
+    ]
+  },
+  {
+    "name": "BMW M2",
+    "price": "\u00a369,950",
+    "year": "2024 (24)",
+    "color": "Frozen Pure Grey",
+    "mileage": "496",
+    "image": "/assets/BMWCar/BMWM2/main.jpg",
+    "slug": "bmw-m2",
+    "brand": "BMW",
+    "interior": "Merino Leather & Alcantara",
+    "fuel": "Petrol",
+    "engine": "3.0L I6 TwinPower Turbo",
+    "transmission": "8-Speed M Steptronic",
+    "bodyStyle": "Coupe",
+    "mainImage": "/assets/BMWCar/BMWM2/main.jpg",
+    "images": [
+      "/assets/BMWCar/BMWM2/1.jpg",
+      "/assets/BMWCar/BMWM2/2.jpg",
+      "/assets/BMWCar/BMWM2/3.jpg",
+      "/assets/BMWCar/BMWM2/4.jpg",
+      "/assets/BMWCar/BMWM2/5.jpg",
+      "/assets/BMWCar/BMWM2/6.jpg",
+      "/assets/BMWCar/BMWM2/7.jpg",
+      "/assets/BMWCar/BMWM2/8.jpg",
+      "/assets/BMWCar/BMWM2/9.jpg",
+      "/assets/BMWCar/BMWM2/10.jpg"
+    ],
+    "video": "/assets/BMWCar/BMWM2/video.mp4",
+    "keyInformation": [
+      "Low Mileage M Performance Model",
+      "Finished in Frozen Pure Grey",
+      "1 Owner From New",
+      "BMW Warranty & Service Pack",
+      "UK Supplied",
+      "Limited Edition Performance Model"
+    ],
+    "options": [
+      "M Carbon Exterior Package",
+      "M Adaptive Suspension",
+      "Harman Kardon Surround Sound System",
+      "BMW Laserlights",
+      "Wireless Apple CarPlay & Android Auto",
+      "M Carbon Bucket Seats",
+      "Parking Assistant Plus with 360 View",
+      "Live Cockpit Professional",
+      "M Drive Professional",
+      "Head-Up Display"
+    ],
+    "overview": "BMW M cars represent the cutting edge of performance, precision, and driving excitement. From the exclusive Alpina Roadster to the track-ready M4 CSL, each vehicle blends German engineering with motorsport heritage and luxury refinement.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.9 secs",
+        "BHP": "503 bhp",
+        "Maximum Speed": "180 mph",
+        "Engine Capacity": "2,993 cc"
+      },
+      "dimensions": {
+        "Height": "1,384 mm",
+        "Length": "4,580 mm",
+        "Width": "1,887 mm"
+      },
+      "economy": {
+        "CO2": "239 g/km",
+        "MPG": "27.4"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "EVO",
+        "quote": "BMW\u2019s M cars deliver a harmonious blend of aggression and elegance on every drive."
+      },
+      {
+        "source": "Top Gear",
+        "quote": "The M2 is pure driver engagement \u2014 compact, powerful, and alive with feel."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "M4 CSL is BMW\u2019s most track-capable 4-series ever built. A true icon in the making."
+      }
+    ]
+  }
+]

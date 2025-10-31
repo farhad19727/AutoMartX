@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Rolls-Royce Cullinan Series II BLACK BADGE",
+    "slug": "rolls-royce-cullinan-series-ii-black-badge",
+    "brand": "Rolls-Royce",
+    "price": "Sold",
+    "year": "2025 (25)",
+    "color": "Crystal over Salamanca Blue",
+    "interior": "Black Alcantara",
+    "mileage": "766",
+    "fuel": "Petrol",
+    "engine": "6.5L V12",
+    "transmission": "7-Speed Sequential",
+    "bodyStyle": "Coupe",
+    "mainImage": "/assets/RollsRoyceCar/Rolls-Royce CullinanSeries11BlackBadge/main.jpg",
+    "images": [
+      "/assets/RollsRoyceCar/Rolls-Royce CullinanSeries11BlackBadge/1.jpg",
+      "/assets/RollsRoyceCar/Rolls-Royce CullinanSeries11BlackBadge/2.jpg",
+      "/assets/RollsRoyceCar/Rolls-Royce CullinanSeries11BlackBadge/3.jpg",
+      "/assets/RollsRoyceCar/Rolls-Royce CullinanSeries11BlackBadge/4.jpg",
+      "/assets/RollsRoyceCar/Rolls-Royce CullinanSeries11BlackBadge/5.jpg",
+      "/assets/RollsRoyceCar/Rolls-Royce CullinanSeries11BlackBadge/6.jpg",
+      "/assets/RollsRoyceCar/Rolls-Royce CullinanSeries11BlackBadge/7.jpg",
+      "/assets/RollsRoyceCar/Rolls-Royce CullinanSeries11BlackBadge/8.jpg",
+      "/assets/RollsRoyceCar/Rolls-Royce CullinanSeries11BlackBadge/9.jpg",
+      "/assets/RollsRoyceCar/Rolls-Royce CullinanSeries11BlackBadge/10.jpg"
+    ],
+    "video": "/assets/RollsRoyceCar/Rolls-Royce CullinanSeries11BlackBadge/video.mp4",
+    "keyInformation": [
+      "1 of 275 Valkyries and 1 of 150 Coupes",
+      "1 Owner From New",
+      "Finished in Lennox Green Paint",
+      "Aston Martin Manufacturer's Warranty until March 2026",
+      "Paint Protection Film (PPF) Applied to Whole Car",
+      "UK Supplied"
+    ],
+    "options": [
+      "20-Inch Matt Black Aluminium Honeycomb Wheels with Bronze Finish",
+      "Lennox Green Paint",
+      "Exposed Gloss Carbon Fibre Twill on Wiper Base, Roof & Engine Cover",
+      "Exposed Satin Twill Carbon Fibre on Clam Veins & Suspension Arms",
+      "Interior Upper Environment in Satin Lacquered Carbon Fibre Twill",
+      "Interior Lower Environment in Fully Exposed Lightweight Carbon Fibre",
+      "Door Pull Stitch in Tuscan Tan",
+      "Seat Pad Stitch in Tuscan Tan",
+      "Brake Calipers Bespoke Machined from Billet Aluminium",
+      "Paint Protection Film (PPF) Applied to Whole Car"
+    ],
+    "overview": "The Aston Martin Valkyrie is a hypercar that blurs the line between Formula One performance and road-legal driving. Co-developed with Red Bull Racing and engineered by legendary F1 designer Adrian Newey. Its ultra-lightweight carbon fibre chassis, extreme aerodynamics, and active suspension system create immense downforce and razor-sharp handling, making it one of the most advanced performance cars ever built...",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "2.5 secs",
+        "BHP": "1139 bhp",
+        "Maximum Speed": "220 mph",
+        "Engine Capacity": "6,499 cc"
+      },
+      "dimensions": {
+        "Height": "1,070 mm",
+        "Length": "4,500 mm",
+        "Width": "1,965 mm"
+      },
+      "economy": {
+        "CO2": "543 g/km",
+        "MPG": "11"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "The Valkyrie is exotic and vastly exciting, and contains one of the most thrilling, visceral and intense internal combustion engines ever."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "This is a car that pushes automotive design to the max and, just like the McLaren F1, 20 years down the road it will likely be spoken about in the same mythical terms. Aston Martin’s first hypercar delivers at every level."
+      },
+      {
+        "source": "EVO",
+        "quote": "It's not the raw acceleration that has your brain buffering – though the way it devours gears is pretty extraordinary – but the speed at which you approach the braking zones..."
+      }
+    ]
+  }
+]

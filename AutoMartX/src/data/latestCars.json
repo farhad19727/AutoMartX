@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Porsche 911 S/T",
+    "slug": "porsche-911-st",
+    "brand": "Porsche",
+    "price": "Under offer",
+    "year": "2025 (25)",
+    "color": "Shore Blue Metallic",
+    "mileage": "40",
+    "image": "/assets/PorscheCar/Porsche911ST/main.jpg"
+  },
+  {
+    "name": "Lamborghini Revuelto",
+    "slug": "lamborghini-revuelto",
+    "brand": "Lamborghini",
+    "price": "£565,000",
+    "year": "2025 (25)",
+    "color": "Grigio Acheso",
+    "mileage": "407",
+    "image": "/assets/Lamborghini/LamborghiniRevuelto/main.jpg"
+  },
+  {
+    "name": "Aston Martin Vanquish V12",
+    "slug": "aston-martin-vanquish-v12",
+    "brand": "Aston Martin",
+    "price": "£374,950",
+    "year": "2025 (74)",
+    "color": "Aluminite Silver (Satin PPF)",
+    "mileage": "1,062",
+    "image": "/assets/AstonMartin/AstonMartinVanquishV12/main.jpg"
+  },
+  {
+    "name": "BMW M2",
+    "slug": "bmw-m2",
+    "brand": "BMW",
+    "price": "£69,950",
+    "year": "2024 (24)",
+    "color": "Frozen Pure Grey",
+    "mileage": "496",
+    "image": "/assets/BMWCar/BMWM2/main.jpg"
+  }
+]

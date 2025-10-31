@@ -1,0 +1,569 @@
+[
+  {
+    "name": "Lamborghini Revuelto",
+    "price": "\u00a3565,000",
+    "year": "2025 (25)",
+    "color": "Grigio Acheso",
+    "mileage": "407",
+    "image": "/assets/Lamborghini/LamborghiniRevuelto/main.jpg",
+    "slug": "lamborghini-revuelto",
+    "brand": "Lamborghini",
+    "interior": "Alcantara & Carbon Fiber",
+    "fuel": "Petrol",
+    "engine": "6.5L V12",
+    "transmission": "8-Speed Dual-Clutch",
+    "bodyStyle": "Coupe",
+    "mainImage": "/assets/Lamborghini/LamborghiniRevuelto/main.jpg",
+    "images": [
+      "/assets/Lamborghini/LamborghiniRevuelto/1.jpg",
+      "/assets/Lamborghini/LamborghiniRevuelto/2.jpg",
+      "/assets/Lamborghini/LamborghiniRevuelto/3.jpg",
+      "/assets/Lamborghini/LamborghiniRevuelto/4.jpg",
+      "/assets/Lamborghini/LamborghiniRevuelto/5.jpg",
+      "/assets/Lamborghini/LamborghiniRevuelto/6.jpg",
+      "/assets/Lamborghini/LamborghiniRevuelto/7.jpg",
+      "/assets/Lamborghini/LamborghiniRevuelto/8.jpg",
+      "/assets/Lamborghini/LamborghiniRevuelto/9.jpg",
+      "/assets/Lamborghini/LamborghiniRevuelto/10.jpg"
+    ],
+    "video": "/assets/Lamborghini/LamborghiniRevuelto/video.mp4",
+    "keyInformation": [
+      "High Performance Supercar",
+      "Finished in Grigio Acheso",
+      "Full Lamborghini Service History",
+      "1 Owner From New",
+      "UK Supplied",
+      "Ceramic Brakes and Sport Exhaust"
+    ],
+    "options": [
+      "Forged 23-Inch Wheels",
+      "Carbon Ceramic Brakes",
+      "Magneto-rheological Suspension",
+      "Carbon Interior Package",
+      "Apple CarPlay & Android Auto",
+      "B&O Premium Sound System",
+      "Heated and Ventilated Seats",
+      "Front & Rear Parking Sensors",
+      "360\u00b0 Surround View Camera",
+      "Adaptive Cruise Control"
+    ],
+    "overview": "Lamborghini represents the pinnacle of Italian exotic car engineering and design. Each model is an embodiment of speed, emotion, and sophistication. Whether it\u2019s the futuristic Revuelto or the versatile Urus, these cars redefine the luxury performance standard.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.3 secs",
+        "BHP": "657 bhp",
+        "Maximum Speed": "190 mph",
+        "Engine Capacity": "3,996 cc"
+      },
+      "dimensions": {
+        "Height": "1,618 mm",
+        "Length": "5,112 mm",
+        "Width": "2,016 mm"
+      },
+      "economy": {
+        "CO2": "320 g/km",
+        "MPG": "20.3"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "The Urus is the world's first Super SUV. Its performance is outrageous for a car of its size."
+      },
+      {
+        "source": "Car and Driver",
+        "quote": "Revuelto marks a hybrid leap into Lamborghini\u2019s future without sacrificing its soul."
+      },
+      {
+        "source": "MotorTrend",
+        "quote": "Whether Huracan or Urus, you\u2019re guaranteed an explosion of adrenaline every time you drive."
+      }
+    ]
+  },
+  {
+    "name": "Lamborghini Revuelto",
+    "price": "\u00a3519,950",
+    "year": "2024 (24)",
+    "color": "Viola Bast",
+    "mileage": "1,979",
+    "image": "/assets/Lamborghini/LamborghiniRevueltoViolaBast/main.jpg",
+    "slug": "lamborghini-revuelto",
+    "brand": "Lamborghini",
+    "interior": "Alcantara & Carbon Fiber",
+    "fuel": "Petrol",
+    "engine": "6.5L V12",
+    "transmission": "8-Speed Dual-Clutch",
+    "bodyStyle": "Coupe",
+    "mainImage": "/assets/Lamborghini/LamborghiniRevueltoViolaBast/main.jpg",
+    "images": [
+      "/assets/Lamborghini/LamborghiniRevueltoViolaBast/1.jpg",
+      "/assets/Lamborghini/LamborghiniRevueltoViolaBast/2.jpg",
+      "/assets/Lamborghini/LamborghiniRevueltoViolaBast/3.jpg",
+      "/assets/Lamborghini/LamborghiniRevueltoViolaBast/4.jpg",
+      "/assets/Lamborghini/LamborghiniRevueltoViolaBast/5.jpg",
+      "/assets/Lamborghini/LamborghiniRevueltoViolaBast/6.jpg",
+      "/assets/Lamborghini/LamborghiniRevueltoViolaBast/7.jpg",
+      "/assets/Lamborghini/LamborghiniRevueltoViolaBast/8.jpg",
+      "/assets/Lamborghini/LamborghiniRevueltoViolaBast/9.jpg",
+      "/assets/Lamborghini/LamborghiniRevueltoViolaBast/10.jpg"
+    ],
+    "video": "/assets/Lamborghini/LamborghiniRevueltoViolaBast/video.mp4",
+    "keyInformation": [
+      "High Performance Supercar",
+      "Finished in Viola Bast",
+      "Full Lamborghini Service History",
+      "1 Owner From New",
+      "UK Supplied",
+      "Ceramic Brakes and Sport Exhaust"
+    ],
+    "options": [
+      "Forged 23-Inch Wheels",
+      "Carbon Ceramic Brakes",
+      "Magneto-rheological Suspension",
+      "Carbon Interior Package",
+      "Apple CarPlay & Android Auto",
+      "B&O Premium Sound System",
+      "Heated and Ventilated Seats",
+      "Front & Rear Parking Sensors",
+      "360\u00b0 Surround View Camera",
+      "Adaptive Cruise Control"
+    ],
+    "overview": "Lamborghini represents the pinnacle of Italian exotic car engineering and design. Each model is an embodiment of speed, emotion, and sophistication. Whether it\u2019s the futuristic Revuelto or the versatile Urus, these cars redefine the luxury performance standard.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.3 secs",
+        "BHP": "657 bhp",
+        "Maximum Speed": "190 mph",
+        "Engine Capacity": "3,996 cc"
+      },
+      "dimensions": {
+        "Height": "1,618 mm",
+        "Length": "5,112 mm",
+        "Width": "2,016 mm"
+      },
+      "economy": {
+        "CO2": "320 g/km",
+        "MPG": "20.3"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "The Urus is the world's first Super SUV. Its performance is outrageous for a car of its size."
+      },
+      {
+        "source": "Car and Driver",
+        "quote": "Revuelto marks a hybrid leap into Lamborghini\u2019s future without sacrificing its soul."
+      },
+      {
+        "source": "MotorTrend",
+        "quote": "Whether Huracan or Urus, you\u2019re guaranteed an explosion of adrenaline every time you drive."
+      }
+    ]
+  },
+  {
+    "name": "Lamborghini Urus SE",
+    "price": "\u00a3282,950",
+    "year": "2025 (25)",
+    "color": "Arancio Apodis",
+    "mileage": "195",
+    "image": "/assets/Lamborghini/LamborghiniURUSSE/main.jpg",
+    "slug": "lamborghini-urus-se",
+    "brand": "Lamborghini",
+    "interior": "Alcantara & Carbon Fiber",
+    "fuel": "Petrol",
+    "engine": "4.0L V8 Twin-Turbo",
+    "transmission": "8-Speed Dual-Clutch",
+    "bodyStyle": "SUV",
+    "mainImage": "/assets/Lamborghini/LamborghiniURUSSE/main.jpg",
+    "images": [
+      "/assets/Lamborghini/LamborghiniURUSSE/1.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSE/2.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSE/3.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSE/4.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSE/5.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSE/6.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSE/7.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSE/8.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSE/9.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSE/10.jpg"
+    ],
+    "video": "/assets/Lamborghini/LamborghiniURUSSE/video.mp4",
+    "keyInformation": [
+      "High Performance Supercar",
+      "Finished in Arancio Apodis",
+      "Full Lamborghini Service History",
+      "1 Owner From New",
+      "UK Supplied",
+      "Ceramic Brakes and Sport Exhaust"
+    ],
+    "options": [
+      "Forged 23-Inch Wheels",
+      "Carbon Ceramic Brakes",
+      "Magneto-rheological Suspension",
+      "Carbon Interior Package",
+      "Apple CarPlay & Android Auto",
+      "B&O Premium Sound System",
+      "Heated and Ventilated Seats",
+      "Front & Rear Parking Sensors",
+      "360\u00b0 Surround View Camera",
+      "Adaptive Cruise Control"
+    ],
+    "overview": "Lamborghini represents the pinnacle of Italian exotic car engineering and design. Each model is an embodiment of speed, emotion, and sophistication. Whether it\u2019s the futuristic Revuelto or the versatile Urus, these cars redefine the luxury performance standard.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.3 secs",
+        "BHP": "657 bhp",
+        "Maximum Speed": "190 mph",
+        "Engine Capacity": "3,996 cc"
+      },
+      "dimensions": {
+        "Height": "1,618 mm",
+        "Length": "5,112 mm",
+        "Width": "2,016 mm"
+      },
+      "economy": {
+        "CO2": "320 g/km",
+        "MPG": "20.3"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "The Urus is the world's first Super SUV. Its performance is outrageous for a car of its size."
+      },
+      {
+        "source": "Car and Driver",
+        "quote": "Revuelto marks a hybrid leap into Lamborghini\u2019s future without sacrificing its soul."
+      },
+      {
+        "source": "MotorTrend",
+        "quote": "Whether Huracan or Urus, you\u2019re guaranteed an explosion of adrenaline every time you drive."
+      }
+    ]
+  },
+  {
+    "name": "Lamborghini Urus S",
+    "price": "\u00a3209,950",
+    "year": "2023 (23)",
+    "color": "Nero Helene",
+    "mileage": "13,190",
+    "image": "/assets/Lamborghini/LamborghiniURUSS/main.jpg",
+    "slug": "lamborghini-urus-s",
+    "brand": "Lamborghini",
+    "interior": "Alcantara & Carbon Fiber",
+    "fuel": "Petrol",
+    "engine": "4.0L V8 Twin-Turbo",
+    "transmission": "8-Speed Dual-Clutch",
+    "bodyStyle": "SUV",
+    "mainImage": "/assets/Lamborghini/LamborghiniURUSS/main.jpg",
+    "images": [
+      "/assets/Lamborghini/LamborghiniURUSS/1.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/2.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/3.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/4.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/5.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/6.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/7.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/8.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/9.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/10.jpg"
+    ],
+    "video": "/assets/Lamborghini/LamborghiniURUSS/video.mp4",
+    "keyInformation": [
+      "High Performance Supercar",
+      "Finished in Nero Helene",
+      "Full Lamborghini Service History",
+      "1 Owner From New",
+      "UK Supplied",
+      "Ceramic Brakes and Sport Exhaust"
+    ],
+    "options": [
+      "Forged 23-Inch Wheels",
+      "Carbon Ceramic Brakes",
+      "Magneto-rheological Suspension",
+      "Carbon Interior Package",
+      "Apple CarPlay & Android Auto",
+      "B&O Premium Sound System",
+      "Heated and Ventilated Seats",
+      "Front & Rear Parking Sensors",
+      "360\u00b0 Surround View Camera",
+      "Adaptive Cruise Control"
+    ],
+    "overview": "Lamborghini represents the pinnacle of Italian exotic car engineering and design. Each model is an embodiment of speed, emotion, and sophistication. Whether it\u2019s the futuristic Revuelto or the versatile Urus, these cars redefine the luxury performance standard.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.3 secs",
+        "BHP": "657 bhp",
+        "Maximum Speed": "190 mph",
+        "Engine Capacity": "3,996 cc"
+      },
+      "dimensions": {
+        "Height": "1,618 mm",
+        "Length": "5,112 mm",
+        "Width": "2,016 mm"
+      },
+      "economy": {
+        "CO2": "320 g/km",
+        "MPG": "20.3"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "The Urus is the world's first Super SUV. Its performance is outrageous for a car of its size."
+      },
+      {
+        "source": "Car and Driver",
+        "quote": "Revuelto marks a hybrid leap into Lamborghini\u2019s future without sacrificing its soul."
+      },
+      {
+        "source": "MotorTrend",
+        "quote": "Whether Huracan or Urus, you\u2019re guaranteed an explosion of adrenaline every time you drive."
+      }
+    ]
+  },
+  {
+    "name": "Lamborghini Huracan LP 640-4 PERFORMANTE SPYDER",
+    "price": "\u00a3209,950",
+    "year": "2018 (18)",
+    "color": "Bianco Icarus",
+    "mileage": "15,343",
+    "image": "/assets/Lamborghini/LamborghiniHuacanLP640-4/main.jpg",
+    "slug": "lamborghini-huracan-lp-640-4-performante-spyder",
+    "brand": "Lamborghini",
+    "interior": "Alcantara & Carbon Fiber",
+    "fuel": "Petrol",
+    "engine": "4.0L V8 Twin-Turbo",
+    "transmission": "8-Speed Dual-Clutch",
+    "bodyStyle": "Coupe",
+    "mainImage": "/assets/Lamborghini/LamborghiniHuacanLP640-4/main.jpg",
+    "images": [
+      "/assets/Lamborghini/LamborghiniHuacanLP640-4/1.jpg",
+      "/assets/Lamborghini/LamborghiniHuacanLP640-4/2.jpg",
+      "/assets/Lamborghini/LamborghiniHuacanLP640-4/3.jpg",
+      "/assets/Lamborghini/LamborghiniHuacanLP640-4/4.jpg",
+      "/assets/Lamborghini/LamborghiniHuacanLP640-4/5.jpg",
+      "/assets/Lamborghini/LamborghiniHuacanLP640-4/6.jpg",
+      "/assets/Lamborghini/LamborghiniHuacanLP640-4/7.jpg",
+      "/assets/Lamborghini/LamborghiniHuacanLP640-4/8.jpg",
+      "/assets/Lamborghini/LamborghiniHuacanLP640-4/9.jpg",
+      "/assets/Lamborghini/LamborghiniHuacanLP640-4/10.jpg"
+    ],
+    "video": "/assets/Lamborghini/LamborghiniHuacanLP640-4/video.mp4",
+    "keyInformation": [
+      "High Performance Supercar",
+      "Finished in Bianco Icarus",
+      "Full Lamborghini Service History",
+      "1 Owner From New",
+      "UK Supplied",
+      "Ceramic Brakes and Sport Exhaust"
+    ],
+    "options": [
+      "Forged 23-Inch Wheels",
+      "Carbon Ceramic Brakes",
+      "Magneto-rheological Suspension",
+      "Carbon Interior Package",
+      "Apple CarPlay & Android Auto",
+      "B&O Premium Sound System",
+      "Heated and Ventilated Seats",
+      "Front & Rear Parking Sensors",
+      "360\u00b0 Surround View Camera",
+      "Adaptive Cruise Control"
+    ],
+    "overview": "Lamborghini represents the pinnacle of Italian exotic car engineering and design. Each model is an embodiment of speed, emotion, and sophistication. Whether it\u2019s the futuristic Revuelto or the versatile Urus, these cars redefine the luxury performance standard.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.3 secs",
+        "BHP": "657 bhp",
+        "Maximum Speed": "190 mph",
+        "Engine Capacity": "3,996 cc"
+      },
+      "dimensions": {
+        "Height": "1,618 mm",
+        "Length": "5,112 mm",
+        "Width": "2,016 mm"
+      },
+      "economy": {
+        "CO2": "320 g/km",
+        "MPG": "20.3"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "The Urus is the world's first Super SUV. Its performance is outrageous for a car of its size."
+      },
+      {
+        "source": "Car and Driver",
+        "quote": "Revuelto marks a hybrid leap into Lamborghini\u2019s future without sacrificing its soul."
+      },
+      {
+        "source": "MotorTrend",
+        "quote": "Whether Huracan or Urus, you\u2019re guaranteed an explosion of adrenaline every time you drive."
+      }
+    ]
+  },
+  {
+    "name": "Lamborghini Huracan TECNICA",
+    "price": "\u00a3207,950",
+    "year": "2023 (23)",
+    "color": "Verde Mantis",
+    "mileage": "6,500",
+    "image": "/assets/Lamborghini/LamborghiniURUSS/main.jpg",
+    "slug": "lamborghini-huracan-tecnica",
+    "brand": "Lamborghini",
+    "interior": "Alcantara & Carbon Fiber",
+    "fuel": "Petrol",
+    "engine": "4.0L V8 Twin-Turbo",
+    "transmission": "8-Speed Dual-Clutch",
+    "bodyStyle": "Coupe",
+    "mainImage": "/assets/Lamborghini/LamborghiniURUSS/main.jpg",
+    "images": [
+      "/assets/Lamborghini/LamborghiniURUSS/1.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/2.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/3.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/4.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/5.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/6.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/7.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/8.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/9.jpg",
+      "/assets/Lamborghini/LamborghiniURUSS/10.jpg"
+    ],
+    "video": "/assets/Lamborghini/LamborghiniURUSS/video.mp4",
+    "keyInformation": [
+      "High Performance Supercar",
+      "Finished in Verde Mantis",
+      "Full Lamborghini Service History",
+      "1 Owner From New",
+      "UK Supplied",
+      "Ceramic Brakes and Sport Exhaust"
+    ],
+    "options": [
+      "Forged 23-Inch Wheels",
+      "Carbon Ceramic Brakes",
+      "Magneto-rheological Suspension",
+      "Carbon Interior Package",
+      "Apple CarPlay & Android Auto",
+      "B&O Premium Sound System",
+      "Heated and Ventilated Seats",
+      "Front & Rear Parking Sensors",
+      "360\u00b0 Surround View Camera",
+      "Adaptive Cruise Control"
+    ],
+    "overview": "Lamborghini represents the pinnacle of Italian exotic car engineering and design. Each model is an embodiment of speed, emotion, and sophistication. Whether it\u2019s the futuristic Revuelto or the versatile Urus, these cars redefine the luxury performance standard.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.3 secs",
+        "BHP": "657 bhp",
+        "Maximum Speed": "190 mph",
+        "Engine Capacity": "3,996 cc"
+      },
+      "dimensions": {
+        "Height": "1,618 mm",
+        "Length": "5,112 mm",
+        "Width": "2,016 mm"
+      },
+      "economy": {
+        "CO2": "320 g/km",
+        "MPG": "20.3"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "The Urus is the world's first Super SUV. Its performance is outrageous for a car of its size."
+      },
+      {
+        "source": "Car and Driver",
+        "quote": "Revuelto marks a hybrid leap into Lamborghini\u2019s future without sacrificing its soul."
+      },
+      {
+        "source": "MotorTrend",
+        "quote": "Whether Huracan or Urus, you\u2019re guaranteed an explosion of adrenaline every time you drive."
+      }
+    ]
+  },
+  {
+    "name": "Lamborghini Urus S",
+    "price": "\u00a3194,950",
+    "year": "2023 (23)",
+    "color": "Verde Hydra",
+    "mileage": "19,787",
+    "image": "/assets/Lamborghini/LamborghiniURUSSVerdeHydra/main.jpg",
+    "slug": "lamborghini-urus-s",
+    "brand": "Lamborghini",
+    "interior": "Alcantara & Carbon Fiber",
+    "fuel": "Petrol",
+    "engine": "4.0L V8 Twin-Turbo",
+    "transmission": "8-Speed Dual-Clutch",
+    "bodyStyle": "SUV",
+    "mainImage": "/assets/Lamborghini/LamborghiniURUSSVerdeHydra/main.jpg",
+    "images": [
+      "/assets/Lamborghini/LamborghiniURUSSVerdeHydra/1.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSVerdeHydra/2.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSVerdeHydra/3.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSVerdeHydra/4.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSVerdeHydra/5.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSVerdeHydra/6.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSVerdeHydra/7.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSVerdeHydra/8.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSVerdeHydra/9.jpg",
+      "/assets/Lamborghini/LamborghiniURUSSVerdeHydra/10.jpg"
+    ],
+    "video": "/assets/Lamborghini/LamborghiniURUSSVerdeHydra/video.mp4",
+    "keyInformation": [
+      "High Performance Supercar",
+      "Finished in Verde Hydra",
+      "Full Lamborghini Service History",
+      "1 Owner From New",
+      "UK Supplied",
+      "Ceramic Brakes and Sport Exhaust"
+    ],
+    "options": [
+      "Forged 23-Inch Wheels",
+      "Carbon Ceramic Brakes",
+      "Magneto-rheological Suspension",
+      "Carbon Interior Package",
+      "Apple CarPlay & Android Auto",
+      "B&O Premium Sound System",
+      "Heated and Ventilated Seats",
+      "Front & Rear Parking Sensors",
+      "360\u00b0 Surround View Camera",
+      "Adaptive Cruise Control"
+    ],
+    "overview": "Lamborghini represents the pinnacle of Italian exotic car engineering and design. Each model is an embodiment of speed, emotion, and sophistication. Whether it\u2019s the futuristic Revuelto or the versatile Urus, these cars redefine the luxury performance standard.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.3 secs",
+        "BHP": "657 bhp",
+        "Maximum Speed": "190 mph",
+        "Engine Capacity": "3,996 cc"
+      },
+      "dimensions": {
+        "Height": "1,618 mm",
+        "Length": "5,112 mm",
+        "Width": "2,016 mm"
+      },
+      "economy": {
+        "CO2": "320 g/km",
+        "MPG": "20.3"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "The Urus is the world's first Super SUV. Its performance is outrageous for a car of its size."
+      },
+      {
+        "source": "Car and Driver",
+        "quote": "Revuelto marks a hybrid leap into Lamborghini\u2019s future without sacrificing its soul."
+      },
+      {
+        "source": "MotorTrend",
+        "quote": "Whether Huracan or Urus, you\u2019re guaranteed an explosion of adrenaline every time you drive."
+      }
+    ]
+  }
+]

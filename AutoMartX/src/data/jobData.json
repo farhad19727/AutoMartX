@@ -1,0 +1,86 @@
+[
+  {
+    "id": "luxury-sales",
+    "title": "Luxury Car Sales Executive",
+    "location": "Melbourne, VIC",
+    "image": "/assets/Career/Job-Open/Car Executive.jpg",
+    "desc": "Drive sales of high-end vehicles and deliver a premium customer experience.",
+    "payRate": "$30/hour + commission",
+    "jobType": "Full-time",
+    "time": "9AM – 6PM, Mon to Sat",
+    "facilities": ["Company Car", "Performance Bonus", "Staff Discounts"],
+    "link": "/career/apply/luxury-sales"
+  },
+  {
+    "id": "front-desk",
+    "title": "Front Desk Receptionist",
+    "location": "Brisbane, QLD",
+    "image": "/assets/Career/Job-Open/Front Desk Receptionist.webp",
+    "desc": "Welcome guests, schedule appointments, and handle dealership inquiries.",
+    "payRate": "$25/hour",
+    "jobType": "Part-time",
+    "time": "8AM – 1PM, Mon to Fri",
+    "facilities": ["Free Lunch", "Health Coverage"],
+    "link": "/career/apply/front-desk"
+  },
+  {
+    "id": "marketing",
+    "title": "Digital Marketing Specialist",
+    "location": "Remote",
+    "image": "/assets/Career/Job-Open/Digital Marketing Specialist.webp",
+    "desc": "Manage campaigns, SEO, and digital branding for AutoMartX.",
+    "payRate": "$40/hour",
+    "jobType": "Remote Contract",
+    "time": "Flexible Hours",
+    "facilities": ["Remote Work", "Monthly Internet Stipend"],
+    "link": "/career/apply/marketing"
+  },
+  {
+    "id": "mechanic",
+    "title": "Senior Auto Mechanic",
+    "location": "Sydney, NSW",
+    "image": "/assets/Career/Job-Open/mechanic-and-vehicle-technician.jpg",
+    "desc": "Maintain luxury vehicles and lead diagnostics and repairs.",
+    "payRate": "$45/hour",
+    "jobType": "Full-time",
+    "time": "8AM – 5PM, Mon to Sat",
+    "facilities": ["Tool Allowance", "On-site Parking", "Overtime Pay"],
+    "link": "/career/apply/mechanic"
+  },
+  {
+  "id": "auto-detailer",
+  "title": "Auto Detailer",
+  "location": "Adelaide, SA",
+  "image": "/assets/Career/Job-Open/Auto Detailer.jpg",
+  "desc": "Clean, polish, and prepare high-end cars for delivery and display.",
+  "payRate": "$22/hour",
+  "jobType": "Casual",
+  "time": "Flexible Shifts",
+  "facilities": ["Uniform Provided", "Training Included", "Flexible Roster"],
+  "link": "/career/apply/auto-detailer"
+},
+{
+  "id": "inventory-analyst",
+  "title": "Inventory Analyst",
+  "location": "Perth, WA",
+  "image": "/assets/Career/Job-Open/Inventory Analyst.jpg",
+  "desc": "Manage vehicle stock levels and logistics reporting for our dealerships.",
+  "payRate": "$35/hour",
+  "jobType": "Full-time",
+  "time": "9AM – 5PM, Mon to Fri",
+  "facilities": ["Laptop Provided", "Health Insurance", "Annual Bonus"],
+  "link": "/career/apply/inventory-analyst"
+},
+{
+  "id": "customer-support",
+  "title": "Customer Support Representative",
+  "location": "Remote",
+  "image": "/assets/Career/Job-Open/customer-service-representative.jpeg",
+  "desc": "Support customers with inquiries and resolve service-related issues online.",
+  "payRate": "$28/hour",
+  "jobType": "Remote Contract",
+  "time": "8AM – 4PM, Mon to Fri",
+  "facilities": ["Remote Setup Support", "Wellness Perks", "Performance Review Bonus"],
+  "link": "/career/apply/customer-support"
+}
+]

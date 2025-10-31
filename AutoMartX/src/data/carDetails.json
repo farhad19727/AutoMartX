@@ -1,0 +1,87 @@
+{
+  "porsche-911-turbo-s": {
+    "brand": "Porsche",
+    "model": "911 Turbo S",
+    "mainImage": "/assets/porsche/911-turbo-s/main-image.webp",
+    "carouselImages": [
+      "/assets/porsche/911-turbo-s/911-s-3.jpeg",
+      "/assets/porsche/911-turbo-s/slide-2.avif",
+      "/assets/porsche/911-turbo-s/porsche-911-turbo-s-cgi.jpeg",
+      "/assets/porsche/911-turbo-s/main-image.avif"
+    ],
+    "specs": {
+      "power": "640 HP",
+      "battery": "105 kWh",
+      "acceleration": "2.4 sec"
+    },
+    "features": [
+      {
+        "image": "/assets/porsche/911-turbo-s/turbocharger.avif",
+        "title": "Exhaust turbocharger",
+        "description": "Larger exhaust turbochargers and piezo injectors are used for the first time. Exhaust manifolds derived from the 911 GT2 RS improve responsiveness and efficiency."
+      },
+      {
+        "image": "/assets/porsche/911-turbo-s/aircooling.avif",
+        "title": "Charge air cooling & engine air",
+        "description": "The powerful 3.0-liter 6-cylinder flat engine with twin turbochargers will give you goosebumps with its incomparable sound alone. The horizontally opposed construction and the traditional position in the rear end of the vehicle also allows for a low center of gravity."
+      },
+      {
+        "image": "/assets/porsche/911-turbo-s/pdk.avif",
+        "title": "8-speed PDK",
+        "description": "Rapid gear shifts and continuous power. The 8-speed Porsche Doppelkupplung (PDK) delivers performance with comfort and speed."
+      },
+      {
+        "image": "/assets/porsche/911-turbo-s/pasm.avif",
+        "title": "PSM",
+        "description": "Porsche Stability Management enhances traction, handling, and overall driving confidence in dynamic conditions."
+      },
+      {
+        "image": "/assets/porsche/911-turbo-s/steering.avif",
+        "title": "Rear axle steering",
+        "description": "Improved agility at low speeds and stability at high speeds through independent rear-wheel movement."
+      }
+    ],
+    "videoUrl": "/assets/porsche/911-turbo-s/porsche-911-turbo-s-highlights.mp4",
+    "heroText": "Maximum power. Maximum performance.",
+    "heroDescription": "The 2025 911 Turbo S is the most powerful and quickest accelerating Porsche 911 production model ever.",
+    "footerText": "Premium Performance Vehicles. Drive the future today."
+  },
+
+  "tesla-model-s": {
+    "brand": "Tesla",
+    "model": "Model S",
+    "mainImage": "/assets/tesla/model-s/main-image.jpg",
+    "carouselImages": [
+      "/assets/tesla/model-s/slide1.jpg",
+      "/assets/tesla/model-s/slide2.jpg",
+      "/assets/tesla/model-s/slide3.jpg",
+      "/assets/tesla/model-s/slide4.jpg"
+    ],
+    "specs": {
+      "power": "670 HP",
+      "battery": "100 kWh",
+      "acceleration": "2.1 sec"
+    },
+    "features": [
+      {
+        "image": "/assets/tesla/model-s/performance.jpg",
+        "title": "Unmatched Acceleration",
+        "description": "Model S is the quickest accelerating car in production, with the ability to go from 0-60 mph in as little as 2.1 seconds."
+      },
+      {
+        "image": "/assets/tesla/model-s/autopilot.jpg",
+        "title": "Autopilot",
+        "description": "Advanced safety and convenience features designed to assist you on the road."
+      },
+      {
+        "image": "/assets/tesla/model-s/interior.jpg",
+        "title": "Luxurious Interior",
+        "description": "Spacious and refined interior with premium materials and advanced technology."
+      }
+    ],
+    "videoUrl": "/assets/tesla/model-s/model-s-highlights.mp4",
+    "heroText": "Electric Powerhouse. Next-Level Performance.",
+    "heroDescription": "Tesla Model S delivers unparalleled electric driving range, performance, and cutting-edge technology.",
+    "footerText": "Drive the future with Tesla's innovation."
+  }
+}

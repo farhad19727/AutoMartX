@@ -1,0 +1,586 @@
+[
+  {
+    "name": "Aston Martin Valkyrie",
+    "price": "POA",
+    "year": "2023 (23)",
+    "color": "Lennox Green",
+    "mileage": "107",
+    "image": "/assets/AstonMartin/AstonMartinValkyrie/main.jpg",
+    "interior": "Black Leather",
+    "fuel": "Petrol",
+    "engine": "6.0L V12",
+    "transmission": "8-Speed Automatic",
+    "bodyStyle": "Coupe",
+    "slug": "aston-martin-valkyrie",
+    "brand": "Aston Martin",
+    "mainImage": "/assets/AstonMartin/AstonMartinValkyrie/main.jpg",
+    "images": [
+      "/assets/AstonMartin/AstonMartinValkyrie/1.jpg",
+      "/assets/AstonMartin/AstonMartinValkyrie/2.jpg",
+      "/assets/AstonMartin/AstonMartinValkyrie/3.jpg",
+      "/assets/AstonMartin/AstonMartinValkyrie/4.jpg",
+      "/assets/AstonMartin/AstonMartinValkyrie/5.jpg",
+      "/assets/AstonMartin/AstonMartinValkyrie/6.jpg",
+      "/assets/AstonMartin/AstonMartinValkyrie/7.jpg",
+      "/assets/AstonMartin/AstonMartinValkyrie/8.jpg",
+      "/assets/AstonMartin/AstonMartinValkyrie/9.jpg"
+    ],
+    "video": "",
+    "keyInformation": [
+      "UK Supplied",
+      "Full-Service History",
+      "Dealer Maintained",
+      "Low Mileage Example"
+    ],
+    "options": [
+      "Premium Sound System",
+      "Carbon Fibre Interior Pack",
+      "Sports Exhaust System",
+      "20-Inch Alloy Wheels"
+    ],
+    "overview": "An exquisite model from Aston Martin, combining luxury, performance, and style. Built for enthusiasts who appreciate craftsmanship and driving excellence.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.5 secs",
+        "BHP": "700 bhp",
+        "Maximum Speed": "200 mph",
+        "Engine Capacity": "6,000 cc"
+      },
+      "dimensions": {
+        "Height": "1,280 mm",
+        "Length": "4,700 mm",
+        "Width": "1,950 mm"
+      },
+      "economy": {
+        "CO2": "360 g/km",
+        "MPG": "17"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "Another masterpiece from Aston Martin, with luxury and raw power fused perfectly."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "It\u2019s a GT with attitude. Powerful, precise and visually stunning."
+      },
+      {
+        "source": "Autocar",
+        "quote": "Effortless grand touring combined with Aston\u2019s trademark refinement."
+      }
+    ]
+  },
+  {
+    "name": "Aston Martin Vanquish ZAGATO SPEEDSTER",
+    "price": "\u00a3445,000",
+    "year": "2018 (18)",
+    "color": "Black Pearl",
+    "mileage": "522",
+    "image": "/assets/AstonMartin/AstoMartinVanquishZagatoSpeedster/main.jpg",
+    "interior": "Black Leather",
+    "fuel": "Petrol",
+    "engine": "6.0L V12",
+    "transmission": "8-Speed Automatic",
+    "bodyStyle": "Coupe",
+    "slug": "aston-martin-vanquish-zagato-speedster",
+    "brand": "Aston Martin",
+    "mainImage": "/assets/AstonMartin/AstoMartinVanquishZagatoSpeedster/main.jpg",
+    "images": [
+      "/assets/AstonMartin/AstoMartinVanquishZagatoSpeedster/main.jpg"
+    ],
+    "video": "",
+    "keyInformation": [
+      "UK Supplied",
+      "Full-Service History",
+      "Dealer Maintained",
+      "Low Mileage Example"
+    ],
+    "options": [
+      "Premium Sound System",
+      "Carbon Fibre Interior Pack",
+      "Sports Exhaust System",
+      "20-Inch Alloy Wheels"
+    ],
+    "overview": "An exquisite model from Aston Martin, combining luxury, performance, and style. Built for enthusiasts who appreciate craftsmanship and driving excellence.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.5 secs",
+        "BHP": "700 bhp",
+        "Maximum Speed": "200 mph",
+        "Engine Capacity": "6,000 cc"
+      },
+      "dimensions": {
+        "Height": "1,280 mm",
+        "Length": "4,700 mm",
+        "Width": "1,950 mm"
+      },
+      "economy": {
+        "CO2": "360 g/km",
+        "MPG": "17"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "Another masterpiece from Aston Martin, with luxury and raw power fused perfectly."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "It\u2019s a GT with attitude. Powerful, precise and visually stunning."
+      },
+      {
+        "source": "Autocar",
+        "quote": "Effortless grand touring combined with Aston\u2019s trademark refinement."
+      }
+    ]
+  },
+  {
+    "name": "Aston Martin Vanquish V12",
+    "price": "\u00a3374,950",
+    "year": "2025 (74)",
+    "color": "Aluminite Silver (Satin PPF)",
+    "mileage": "1,062",
+    "image": "/assets/AstonMartin/AstonMartinVanquishV12/main.jpg",
+    "interior": "Black Leather",
+    "fuel": "Petrol",
+    "engine": "6.0L V12",
+    "transmission": "8-Speed Automatic",
+    "bodyStyle": "Coupe",
+    "slug": "aston-martin-vanquish-v12",
+    "brand": "Aston Martin",
+    "mainImage": "/assets/AstonMartin/AstonMartinVanquishV12/main.jpg",
+    "images": [
+      "/assets/AstonMartin/AstonMartinVanquishV12/main.jpg"
+    ],
+    "video": "",
+    "keyInformation": [
+      "UK Supplied",
+      "Full-Service History",
+      "Dealer Maintained",
+      "Low Mileage Example"
+    ],
+    "options": [
+      "Premium Sound System",
+      "Carbon Fibre Interior Pack",
+      "Sports Exhaust System",
+      "20-Inch Alloy Wheels"
+    ],
+    "overview": "An exquisite model from Aston Martin, combining luxury, performance, and style. Built for enthusiasts who appreciate craftsmanship and driving excellence.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.5 secs",
+        "BHP": "700 bhp",
+        "Maximum Speed": "200 mph",
+        "Engine Capacity": "6,000 cc"
+      },
+      "dimensions": {
+        "Height": "1,280 mm",
+        "Length": "4,700 mm",
+        "Width": "1,950 mm"
+      },
+      "economy": {
+        "CO2": "360 g/km",
+        "MPG": "17"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "Another masterpiece from Aston Martin, with luxury and raw power fused perfectly."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "It\u2019s a GT with attitude. Powerful, precise and visually stunning."
+      },
+      {
+        "source": "Autocar",
+        "quote": "Effortless grand touring combined with Aston\u2019s trademark refinement."
+      }
+    ]
+  },
+  {
+    "name": "Aston Martin Vanquish V12 ZAGATO",
+    "price": "\u00a3299,950",
+    "year": "2017 (17)",
+    "color": "Scintilla Silver",
+    "mileage": "479",
+    "image": "/assets/AstonMartin/AstonMartinVanquishV12Zagato/main.jpg",
+    "interior": "Black Leather",
+    "fuel": "Petrol",
+    "engine": "6.0L V12",
+    "transmission": "8-Speed Automatic",
+    "bodyStyle": "Coupe",
+    "slug": "aston-martin-vanquish-v12-zagato",
+    "brand": "Aston Martin",
+    "mainImage": "/assets/AstonMartin/AstonMartinVanquishV12Zagato/main.jpg",
+    "images": [
+      "/assets/AstonMartin/AstonMartinVanquishV12Zagato/main.jpg"
+    ],
+    "video": "",
+    "keyInformation": [
+      "UK Supplied",
+      "Full-Service History",
+      "Dealer Maintained",
+      "Low Mileage Example"
+    ],
+    "options": [
+      "Premium Sound System",
+      "Carbon Fibre Interior Pack",
+      "Sports Exhaust System",
+      "20-Inch Alloy Wheels"
+    ],
+    "overview": "An exquisite model from Aston Martin, combining luxury, performance, and style. Built for enthusiasts who appreciate craftsmanship and driving excellence.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.5 secs",
+        "BHP": "700 bhp",
+        "Maximum Speed": "200 mph",
+        "Engine Capacity": "6,000 cc"
+      },
+      "dimensions": {
+        "Height": "1,280 mm",
+        "Length": "4,700 mm",
+        "Width": "1,950 mm"
+      },
+      "economy": {
+        "CO2": "360 g/km",
+        "MPG": "17"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "Another masterpiece from Aston Martin, with luxury and raw power fused perfectly."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "It\u2019s a GT with attitude. Powerful, precise and visually stunning."
+      },
+      {
+        "source": "Autocar",
+        "quote": "Effortless grand touring combined with Aston\u2019s trademark refinement."
+      }
+    ]
+  },
+  {
+    "name": "Aston Martin DBS Superleggera",
+    "price": "\u00a3139,950",
+    "year": "2020 (70)",
+    "color": "Lightning Silver",
+    "mileage": "5,335",
+    "image": "/assets/AstonMartin/AstonMartinDBSSuperleggera/main.jpg",
+    "interior": "Black Leather",
+    "fuel": "Petrol",
+    "engine": "6.0L V12",
+    "transmission": "8-Speed Automatic",
+    "bodyStyle": "Coupe",
+    "slug": "aston-martin-dbs-superleggera",
+    "brand": "Aston Martin",
+    "mainImage": "/assets/AstonMartin/AstonMartinDBSSuperleggera/main.jpg",
+    "images": [
+      "/assets/AstonMartin/AstonMartinDBSSuperleggera/main.jpg"
+    ],
+    "video": "",
+    "keyInformation": [
+      "UK Supplied",
+      "Full-Service History",
+      "Dealer Maintained",
+      "Low Mileage Example"
+    ],
+    "options": [
+      "Premium Sound System",
+      "Carbon Fibre Interior Pack",
+      "Sports Exhaust System",
+      "20-Inch Alloy Wheels"
+    ],
+    "overview": "An exquisite model from Aston Martin, combining luxury, performance, and style. Built for enthusiasts who appreciate craftsmanship and driving excellence.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.5 secs",
+        "BHP": "700 bhp",
+        "Maximum Speed": "200 mph",
+        "Engine Capacity": "6,000 cc"
+      },
+      "dimensions": {
+        "Height": "1,280 mm",
+        "Length": "4,700 mm",
+        "Width": "1,950 mm"
+      },
+      "economy": {
+        "CO2": "360 g/km",
+        "MPG": "17"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "Another masterpiece from Aston Martin, with luxury and raw power fused perfectly."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "It\u2019s a GT with attitude. Powerful, precise and visually stunning."
+      },
+      {
+        "source": "Autocar",
+        "quote": "Effortless grand touring combined with Aston\u2019s trademark refinement."
+      }
+    ]
+  },
+  {
+    "name": "Aston Martin V8 Vantage ROADSTER",
+    "price": "\u00a3119,950",
+    "year": "2024 (24)",
+    "color": "Royal Indigo",
+    "mileage": "1,983",
+    "image": "/assets/AstonMartin/AstonzmartinV8VantageRoadster/main.jpg",
+    "interior": "Black Leather",
+    "fuel": "Petrol",
+    "engine": "6.0L V12",
+    "transmission": "8-Speed Automatic",
+    "bodyStyle": "Coupe",
+    "slug": "aston-martin-v8-vantage-roadster",
+    "brand": "Aston Martin",
+    "mainImage": "/assets/AstonMartin/AstonzmartinV8VantageRoadster/main.jpg",
+    "images": [
+      "/assets/AstonMartin/AstonzmartinV8VantageRoadster/main.jpg"
+    ],
+    "video": "",
+    "keyInformation": [
+      "UK Supplied",
+      "Full-Service History",
+      "Dealer Maintained",
+      "Low Mileage Example"
+    ],
+    "options": [
+      "Premium Sound System",
+      "Carbon Fibre Interior Pack",
+      "Sports Exhaust System",
+      "20-Inch Alloy Wheels"
+    ],
+    "overview": "An exquisite model from Aston Martin, combining luxury, performance, and style. Built for enthusiasts who appreciate craftsmanship and driving excellence.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.5 secs",
+        "BHP": "700 bhp",
+        "Maximum Speed": "200 mph",
+        "Engine Capacity": "6,000 cc"
+      },
+      "dimensions": {
+        "Height": "1,280 mm",
+        "Length": "4,700 mm",
+        "Width": "1,950 mm"
+      },
+      "economy": {
+        "CO2": "360 g/km",
+        "MPG": "17"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "Another masterpiece from Aston Martin, with luxury and raw power fused perfectly."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "It\u2019s a GT with attitude. Powerful, precise and visually stunning."
+      },
+      {
+        "source": "Autocar",
+        "quote": "Effortless grand touring combined with Aston\u2019s trademark refinement."
+      }
+    ]
+  },
+  {
+    "name": "Aston Martin V12 Vantage S",
+    "price": "\u00a386,950",
+    "year": "2016 (16)",
+    "color": "Flame Orange AML",
+    "mileage": "4,394",
+    "image": "/assets/AstonMartin/AstonMartinV12VantageS/main.jpg",
+    "interior": "Black Leather",
+    "fuel": "Petrol",
+    "engine": "6.0L V12",
+    "transmission": "8-Speed Automatic",
+    "bodyStyle": "Coupe",
+    "slug": "aston-martin-v12-vantage-s",
+    "brand": "Aston Martin",
+    "mainImage": "/assets/AstonMartin/AstonMartinV12VantageS/main.jpg",
+    "images": [
+      "/assets/AstonMartin/AstonMartinV12VantageS/main.jpg"
+    ],
+    "video": "",
+    "keyInformation": [
+      "UK Supplied",
+      "Full-Service History",
+      "Dealer Maintained",
+      "Low Mileage Example"
+    ],
+    "options": [
+      "Premium Sound System",
+      "Carbon Fibre Interior Pack",
+      "Sports Exhaust System",
+      "20-Inch Alloy Wheels"
+    ],
+    "overview": "An exquisite model from Aston Martin, combining luxury, performance, and style. Built for enthusiasts who appreciate craftsmanship and driving excellence.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.5 secs",
+        "BHP": "700 bhp",
+        "Maximum Speed": "200 mph",
+        "Engine Capacity": "6,000 cc"
+      },
+      "dimensions": {
+        "Height": "1,280 mm",
+        "Length": "4,700 mm",
+        "Width": "1,950 mm"
+      },
+      "economy": {
+        "CO2": "360 g/km",
+        "MPG": "17"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "Another masterpiece from Aston Martin, with luxury and raw power fused perfectly."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "It\u2019s a GT with attitude. Powerful, precise and visually stunning."
+      },
+      {
+        "source": "Autocar",
+        "quote": "Effortless grand touring combined with Aston\u2019s trademark refinement."
+      }
+    ]
+  },
+  {
+    "name": "Aston Martin DBS V12",
+    "price": "Sold",
+    "year": "2010 (59)",
+    "color": "Quantum Silver",
+    "mileage": "20,651",
+    "image": "/assets/AstonMartin/AstonMartinDBSV12QuantumSilver/main.jpg",
+    "interior": "Black Leather",
+    "fuel": "Petrol",
+    "engine": "6.0L V12",
+    "transmission": "8-Speed Automatic",
+    "bodyStyle": "Coupe",
+    "slug": "aston-martin-dbs-v12",
+    "brand": "Aston Martin",
+    "mainImage": "/assets/AstonMartin/AstonMartinDBSV12QuantumSilver/main.jpg",
+    "images": [
+      "/assets/AstonMartin/AstonMartinDBSV12QuantumSilver/main.jpg"
+    ],
+    "video": "",
+    "keyInformation": [
+      "UK Supplied",
+      "Full-Service History",
+      "Dealer Maintained",
+      "Low Mileage Example"
+    ],
+    "options": [
+      "Premium Sound System",
+      "Carbon Fibre Interior Pack",
+      "Sports Exhaust System",
+      "20-Inch Alloy Wheels"
+    ],
+    "overview": "An exquisite model from Aston Martin, combining luxury, performance, and style. Built for enthusiasts who appreciate craftsmanship and driving excellence.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.5 secs",
+        "BHP": "700 bhp",
+        "Maximum Speed": "200 mph",
+        "Engine Capacity": "6,000 cc"
+      },
+      "dimensions": {
+        "Height": "1,280 mm",
+        "Length": "4,700 mm",
+        "Width": "1,950 mm"
+      },
+      "economy": {
+        "CO2": "360 g/km",
+        "MPG": "17"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "Another masterpiece from Aston Martin, with luxury and raw power fused perfectly."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "It\u2019s a GT with attitude. Powerful, precise and visually stunning."
+      },
+      {
+        "source": "Autocar",
+        "quote": "Effortless grand touring combined with Aston\u2019s trademark refinement."
+      }
+    ]
+  },
+  {
+    "name": "Aston Martin V12 Vantage S",
+    "price": "Sold",
+    "year": "2016 (16)",
+    "color": "Diavolo Red",
+    "mileage": "6,148",
+    "image": "/assets/AstonMartin/AstonMartinV12VantageSDiavoloRed/main.jpg",
+    "interior": "Black Leather",
+    "fuel": "Petrol",
+    "engine": "6.0L V12",
+    "transmission": "8-Speed Automatic",
+    "bodyStyle": "Coupe",
+    "slug": "aston-martin-v12-vantage-s",
+    "brand": "Aston Martin",
+    "mainImage": "/assets/AstonMartin/AstonMartinV12VantageSDiavoloRed/main.jpg",
+    "images": [
+      "/assets/AstonMartin/AstonMartinV12VantageSDiavoloRed/main.jpg"
+    ],
+    "video": "",
+    "keyInformation": [
+      "UK Supplied",
+      "Full-Service History",
+      "Dealer Maintained",
+      "Low Mileage Example"
+    ],
+    "options": [
+      "Premium Sound System",
+      "Carbon Fibre Interior Pack",
+      "Sports Exhaust System",
+      "20-Inch Alloy Wheels"
+    ],
+    "overview": "An exquisite model from Aston Martin, combining luxury, performance, and style. Built for enthusiasts who appreciate craftsmanship and driving excellence.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.5 secs",
+        "BHP": "700 bhp",
+        "Maximum Speed": "200 mph",
+        "Engine Capacity": "6,000 cc"
+      },
+      "dimensions": {
+        "Height": "1,280 mm",
+        "Length": "4,700 mm",
+        "Width": "1,950 mm"
+      },
+      "economy": {
+        "CO2": "360 g/km",
+        "MPG": "17"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "Another masterpiece from Aston Martin, with luxury and raw power fused perfectly."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "It\u2019s a GT with attitude. Powerful, precise and visually stunning."
+      },
+      {
+        "source": "Autocar",
+        "quote": "Effortless grand touring combined with Aston\u2019s trademark refinement."
+      }
+    ]
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "leadership": [
+    
+    {
+    "name": "Aksatul Jasim Najat",
+    "role": "Founder & Chairman",
+    "image": "/assets/MeetTheTeam/Najat.jpg",
+    "bio": "Aksatul Jasim is the Founder and Chairman of AutoMartX, bringing a passion for innovation and technology to the automotive sector. She is currently pursuing a degree in Computer Science and Engineering at International Islamic University Chittagong. Her leadership and commitment to excellence continue to drive the vision of the company forward."
+  },
+  {
+    "name": "Safia Tasnim",
+    "role": "Director & CEO",
+    "image": "/assets/MeetTheTeam/Safia.jpg",
+    "bio": "Safia is the Director and CEO of AutoMartX, leading the company with creativity and strategic insight. She is also a student of Computer Science and Engineering at International Islamic University Chittagong. Safia's expertise in digital transformation and brand development plays a key role in the company’s ongoing success."
+  }
+
+
+  ],
+  "teams": [
+    {
+      "title": "The Sales Team",
+      "members": [
+        {
+          "name": "Anthony Gallay",
+          "role": "Sales Manager",
+          "image": "/assets/MeetTheTeam/Sales/Anothony.jpg"
+        },
+        {
+          "name": "Ben Lacey",
+          "role": "Sales Executive",
+          "image": "/assets/MeetTheTeam/Sales/Ban lacey.jpg"
+        },
+        {
+          "name": "Kristian Wilkin",
+          "role": "Sales Executive",
+          "image": "/assets/MeetTheTeam/Sales/Kristian.jpeg"
+        }
+      ]
+    },
+    {
+      "title": "Admin Team",
+      "members": [
+        {
+          "name": "Sarah Lane",
+          "role": "Admin Manager",
+          "image": "/assets/MeetTheTeam/Admin/Sarah Lane.avif"
+        }
+      ]
+    },
+    {
+      "title": "Marketing Team",
+      "members": [
+        {
+          "name": "John Marks",
+          "role": "Marketing Lead",
+          "image": "/assets/MeetTheTeam/Marketing/John.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Drivers",
+      "members": [
+        {
+          "name": "Adam White",
+          "role": "Delivery Driver",
+          "image": "/assets/MeetTheTeam/Driver/Some.jpg"
+        }
+      ]
+    }
+  ]
+}

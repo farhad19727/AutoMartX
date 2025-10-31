@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "title": "The Rise of Electric Supercars",
+    "excerpt": "Electric vehicles have taken the world by storm, merging speed with sustainability.",
+    "coverImage": "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=600&q=80",
+    "datePublished": "2025-07-01",
+    "author": {
+      "name": "Alex Carter",
+      "avatar": "https://randomuser.me/api/portraits/men/32.jpg"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Autonomous Cars: The Future is Here",
+    "excerpt": "Self-driving cars are changing the way we think about transportation and safety.",
+    "coverImage": "https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=600&q=80",
+    "datePublished": "2025-06-15",
+    "author": {
+      "name": "Lisa Brown",
+      "avatar": "https://randomuser.me/api/portraits/women/44.jpg"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Top 10 Classic Cars of All Time",
+    "excerpt": "A nostalgic look at the most iconic classic cars that shaped automotive history.",
+    "coverImage": "https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=600&q=80",
+    "datePublished": "2025-05-20",
+    "author": {
+      "name": "Michael Lee",
+      "avatar": "https://randomuser.me/api/portraits/men/50.jpg"
+    }
+  },
+  {
+    "id": 4,
+    "title": "How to Maintain Your Car Like a Pro",
+    "excerpt": "Essential tips and tricks to keep your car running smoothly for years.",
+    "coverImage": "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=600&q=80",
+    "datePublished": "2025-07-05",
+    "author": {
+      "name": "Sarah Kim",
+      "avatar": "https://randomuser.me/api/portraits/women/68.jpg"
+    }
+  },
+  {
+    "id": 5,
+    "title": "Electric vs Gasoline: Which Is Better?",
+    "excerpt": "Comparing the pros and cons of electric cars versus traditional gasoline vehicles.",
+    "coverImage": "https://images.unsplash.com/photo-1549921296-5c4d50e9884f?auto=format&fit=crop&w=600&q=80",
+    "datePublished": "2025-06-10",
+    "author": {
+      "name": "David Smith",
+      "avatar": "https://randomuser.me/api/portraits/men/22.jpg"
+    }
+  },
+  {
+    "id": 6,
+    "title": "The Best Off-Road Vehicles for Adventure",
+    "excerpt": "Explore the top off-road vehicles that can take you anywhere.",
+    "coverImage": "https://images.unsplash.com/photo-1506719040633-5ae30720b2b6?auto=format&fit=crop&w=600&q=80",
+    "datePublished": "2025-05-30",
+    "author": {
+      "name": "Emily Johnson",
+      "avatar": "https://randomuser.me/api/portraits/women/37.jpg"
+    }
+  },
+  {
+    "id": 7,
+    "title": "Innovations in Car Safety Technology",
+    "excerpt": "How new safety features are making driving safer than ever before.",
+    "coverImage": "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=600&q=80",
+    "datePublished": "2025-07-08",
+    "author": {
+      "name": "James Wilson",
+      "avatar": "https://randomuser.me/api/portraits/men/60.jpg"
+    }
+  },
+  {
+    "id": 8,
+    "title": "Vintage Car Shows to Visit in 2025",
+    "excerpt": "Discover the best vintage car shows happening this year.",
+    "coverImage": "https://images.unsplash.com/photo-1508051123996-69f8caf4891e?auto=format&fit=crop&w=600&q=80",
+    "datePublished": "2025-06-22",
+    "author": {
+      "name": "Anna Davis",
+      "avatar": "https://randomuser.me/api/portraits/women/45.jpg"
+    }
+  },
+  {
+    "id": 9,
+    "title": "How to Choose the Right Tires for Your Car",
+    "excerpt": "A guide to picking tires that fit your driving style and conditions.",
+    "coverImage": "https://images.unsplash.com/photo-1518458028785-8fbcd101ebb9?auto=format&fit=crop&w=600&q=80",
+    "datePublished": "2025-07-03",
+    "author": {
+      "name": "Robert Martinez",
+      "avatar": "https://randomuser.me/api/portraits/men/55.jpg"
+    }
+  }
+]

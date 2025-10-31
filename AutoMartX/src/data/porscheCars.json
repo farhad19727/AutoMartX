@@ -1,0 +1,408 @@
+[
+  {
+    "name": "Porsche 911 GT3 Touring (992)",
+    "slug": "porsche-911-gt3-touring-992",
+    "year": "2022 (22)",
+    "price": "\u00a3172,950",
+    "color": "Agate Grey Metallic",
+    "mileage": "4,153",
+    "image": "/assets/PorscheCar/Porche911GT3Touring(992)GreyMetalic/main.jpg",
+    "brand": "Porsche",
+    "interior": "Leather & Alcantara",
+    "fuel": "Petrol",
+    "engine": "3.0L Twin-Turbo Flat-6",
+    "transmission": "8-Speed PDK",
+    "bodyStyle": "Coupe",
+    "mainImage": "/assets/PorscheCar/Porche911GT3Touring(992)GreyMetalic/main.jpeg",
+    "images": [
+      "/assets/PorscheCar/Porche911GT3Touring(992)GreyMetalic/9.avif",
+      "/assets/PorscheCar/Porche911GT3Touring(992)GreyMetalic/10.avif",
+      "/assets/PorscheCar/Porche911GT3Touring(992)GreyMetalic/1.avif",
+      "/assets/PorscheCar/Porche911GT3Touring(992)GreyMetalic/2.avif",
+      "/assets/PorscheCar/Porche911GT3Touring(992)GreyMetalic/3.avif",
+      "/assets/PorscheCar/Porche911GT3Touring(992)GreyMetalic/4.avif",
+      "/assets/PorscheCar/Porche911GT3Touring(992)GreyMetalic/5.avif",
+      "/assets/PorscheCar/Porche911GT3Touring(992)GreyMetalic/6.avif",
+      "/assets/PorscheCar/Porche911GT3Touring(992)GreyMetalic/7.avif",
+      "/assets/PorscheCar/Porche911GT3Touring(992)GreyMetalic/8.avif"
+      
+    ],
+    "video": "https://www.youtube.com/embed/qEcB9Pox9Rk",
+    "keyInformation": [
+      "1 Owner From New",
+      "Full Porsche Service History",
+      "Finished in Agate Grey Metallic",
+      "Porsche Warranty Active",
+      "PPF Applied to Front",
+      "UK Supplied"
+    ],
+    "options": [
+      "20/21-Inch RS Spyder Design Wheels",
+      "BOSE\u00ae Surround Sound System",
+      "LED Matrix Headlights with PDLS Plus",
+      "Carbon Fibre Interior Package",
+      "Adaptive Sports Seats Plus (18-way)",
+      "Chrono Package",
+      "Heated Multifunction GT Sports Steering Wheel",
+      "Porsche Crest on Headrests",
+      "Front Axle Lift System",
+      "Reversing Camera with Surround View"
+    ],
+    "overview": "The Porsche 911 continues its legacy as the quintessential sports car with unmatched performance, timeless design, and cutting-edge technology. With precision handling, powerful turbocharged engines, and luxurious features, each variant offers a unique blend of track-focused performance and everyday comfort.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.4 secs",
+        "BHP": "473 bhp",
+        "Maximum Speed": "198 mph",
+        "Engine Capacity": "2,981 cc"
+      },
+      "dimensions": {
+        "Height": "1,298 mm",
+        "Length": "4,519 mm",
+        "Width": "1,852 mm"
+      },
+      "economy": {
+        "CO2": "245 g/km",
+        "MPG": "25.4"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "The 911 redefines precision performance for the modern era."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "A daily driver with track-ready performance and signature Porsche luxury."
+      },
+      {
+        "source": "EVO",
+        "quote": "Still the benchmark for sports cars \u2014 thrilling, refined, and beautifully engineered."
+      }
+    ]
+  },
+  {
+    "name": "Porsche 718 Spyder RS",
+    "slug": "porsche-718-spyder-rs",
+    "year": "2024 (24)",
+    "price": "\u00a3134,950",
+    "color": "Black",
+    "mileage": "955",
+    "image": "/assets/PorscheCar/Porsche718SpyderRs/main.jpg",
+    "brand": "Porsche",
+    "interior": "Leather & Alcantara",
+    "fuel": "Petrol",
+    "engine": "3.0L Twin-Turbo Flat-6",
+    "transmission": "8-Speed PDK",
+    "bodyStyle": "Coupe",
+    "mainImage": "/assets/PorscheCar/Porsche718SpyderRs/main.jpg",
+    "images": [
+      "/assets/PorscheCar/Porsche718SpyderRs/1.jpg",
+      "/assets/PorscheCar/Porsche718SpyderRs/2.jpg",
+      "/assets/PorscheCar/Porsche718SpyderRs/3.jpg",
+      "/assets/PorscheCar/Porsche718SpyderRs/4.jpg",
+      "/assets/PorscheCar/Porsche718SpyderRs/5.jpg",
+      "/assets/PorscheCar/Porsche718SpyderRs/6.jpg",
+      "/assets/PorscheCar/Porsche718SpyderRs/7.jpg",
+      "/assets/PorscheCar/Porsche718SpyderRs/8.jpg",
+      "/assets/PorscheCar/Porsche718SpyderRs/9.jpg",
+      "/assets/PorscheCar/Porsche718SpyderRs/10.jpg"
+    ],
+    "video": "/assets/PorscheCar/Porsche718SpyderRs/video.mp4",
+    "keyInformation": [
+      "1 Owner From New",
+      "Full Porsche Service History",
+      "Finished in Black",
+      "Porsche Warranty Active",
+      "PPF Applied to Front",
+      "UK Supplied"
+    ],
+    "options": [
+      "20/21-Inch RS Spyder Design Wheels",
+      "BOSE\u00ae Surround Sound System",
+      "LED Matrix Headlights with PDLS Plus",
+      "Carbon Fibre Interior Package",
+      "Adaptive Sports Seats Plus (18-way)",
+      "Chrono Package",
+      "Heated Multifunction GT Sports Steering Wheel",
+      "Porsche Crest on Headrests",
+      "Front Axle Lift System",
+      "Reversing Camera with Surround View"
+    ],
+    "overview": "The Porsche 911 continues its legacy as the quintessential sports car with unmatched performance, timeless design, and cutting-edge technology. With precision handling, powerful turbocharged engines, and luxurious features, each variant offers a unique blend of track-focused performance and everyday comfort.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.4 secs",
+        "BHP": "473 bhp",
+        "Maximum Speed": "198 mph",
+        "Engine Capacity": "2,981 cc"
+      },
+      "dimensions": {
+        "Height": "1,298 mm",
+        "Length": "4,519 mm",
+        "Width": "1,852 mm"
+      },
+      "economy": {
+        "CO2": "245 g/km",
+        "MPG": "25.4"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "The 911 redefines precision performance for the modern era."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "A daily driver with track-ready performance and signature Porsche luxury."
+      },
+      {
+        "source": "EVO",
+        "quote": "Still the benchmark for sports cars \u2014 thrilling, refined, and beautifully engineered."
+      }
+    ]
+  },
+  {
+    "name": "Porsche 911 Carrera S (992)",
+    "slug": "porsche-911-carrera-s-992",
+    "year": "2019 (19)",
+    "price": "Sold",
+    "color": "Aventurine Green Metallic",
+    "mileage": "18,945",
+    "image": "/assets/PorscheCar/Porsche911CarreraS(992)/main.jpg",
+    "brand": "Porsche",
+    "interior": "Leather & Alcantara",
+    "fuel": "Petrol",
+    "engine": "3.0L Twin-Turbo Flat-6",
+    "transmission": "8-Speed PDK",
+    "bodyStyle": "Coupe",
+    "mainImage": "/assets/PorscheCar/Porsche911CarreraS(992)/main.jpg",
+    "images": [
+      "/assets/PorscheCar/Porsche911CarreraS(992)/1.jpg",
+      "/assets/PorscheCar/Porsche911CarreraS(992)/2.jpg",
+      "/assets/PorscheCar/Porsche911CarreraS(992)/3.jpg",
+      "/assets/PorscheCar/Porsche911CarreraS(992)/4.jpg",
+      "/assets/PorscheCar/Porsche911CarreraS(992)/5.jpg",
+      "/assets/PorscheCar/Porsche911CarreraS(992)/6.jpg",
+      "/assets/PorscheCar/Porsche911CarreraS(992)/7.jpg",
+      "/assets/PorscheCar/Porsche911CarreraS(992)/8.jpg",
+      "/assets/PorscheCar/Porsche911CarreraS(992)/9.jpg",
+      "/assets/PorscheCar/Porsche911CarreraS(992)/10.jpg"
+    ],
+    "video": "/assets/PorscheCar/Porsche911CarreraS(992)/video.mp4",
+    "keyInformation": [
+      "1 Owner From New",
+      "Full Porsche Service History",
+      "Finished in Aventurine Green Metallic",
+      "Porsche Warranty Active",
+      "PPF Applied to Front",
+      "UK Supplied"
+    ],
+    "options": [
+      "20/21-Inch RS Spyder Design Wheels",
+      "BOSE\u00ae Surround Sound System",
+      "LED Matrix Headlights with PDLS Plus",
+      "Carbon Fibre Interior Package",
+      "Adaptive Sports Seats Plus (18-way)",
+      "Chrono Package",
+      "Heated Multifunction GT Sports Steering Wheel",
+      "Porsche Crest on Headrests",
+      "Front Axle Lift System",
+      "Reversing Camera with Surround View"
+    ],
+    "overview": "The Porsche 911 continues its legacy as the quintessential sports car with unmatched performance, timeless design, and cutting-edge technology. With precision handling, powerful turbocharged engines, and luxurious features, each variant offers a unique blend of track-focused performance and everyday comfort.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.4 secs",
+        "BHP": "473 bhp",
+        "Maximum Speed": "198 mph",
+        "Engine Capacity": "2,981 cc"
+      },
+      "dimensions": {
+        "Height": "1,298 mm",
+        "Length": "4,519 mm",
+        "Width": "1,852 mm"
+      },
+      "economy": {
+        "CO2": "245 g/km",
+        "MPG": "25.4"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "The 911 redefines precision performance for the modern era."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "A daily driver with track-ready performance and signature Porsche luxury."
+      },
+      {
+        "source": "EVO",
+        "quote": "Still the benchmark for sports cars \u2014 thrilling, refined, and beautifully engineered."
+      }
+    ]
+  },
+  {
+    "name": "Porsche 911 GT3 RS (992)",
+    "slug": "porsche-911-gt3-rs-992",
+    "year": "2025 (25)",
+    "price": "\u00a3289,950",
+    "color": "PTS Olympic Blue",
+    "mileage": "98",
+    "image": "/assets/PorscheCar/Porsche911GT3RS(992)/main.jpg",
+    "brand": "Porsche",
+    "interior": "Leather & Alcantara",
+    "fuel": "Petrol",
+    "engine": "3.0L Twin-Turbo Flat-6",
+    "transmission": "8-Speed PDK",
+    "bodyStyle": "Coupe",
+    "mainImage": "/assets/PorscheCar/Porsche911GT3RS(992)/main.jpg",
+    "images": [
+      "/assets/PorscheCar/Porsche911GT3RS(992)/1.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)/2.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)/3.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)/4.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)/5.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)/6.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)/7.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)/8.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)/9.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)/10.jpg"
+    ],
+    "video": "/assets/PorscheCar/Porsche911GT3RS(992)/video.mp4",
+    "keyInformation": [
+      "1 Owner From New",
+      "Full Porsche Service History",
+      "Finished in PTS Olympic Blue",
+      "Porsche Warranty Active",
+      "PPF Applied to Front",
+      "UK Supplied"
+    ],
+    "options": [
+      "20/21-Inch RS Spyder Design Wheels",
+      "BOSE\u00ae Surround Sound System",
+      "LED Matrix Headlights with PDLS Plus",
+      "Carbon Fibre Interior Package",
+      "Adaptive Sports Seats Plus (18-way)",
+      "Chrono Package",
+      "Heated Multifunction GT Sports Steering Wheel",
+      "Porsche Crest on Headrests",
+      "Front Axle Lift System",
+      "Reversing Camera with Surround View"
+    ],
+    "overview": "The Porsche 911 continues its legacy as the quintessential sports car with unmatched performance, timeless design, and cutting-edge technology. With precision handling, powerful turbocharged engines, and luxurious features, each variant offers a unique blend of track-focused performance and everyday comfort.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.4 secs",
+        "BHP": "473 bhp",
+        "Maximum Speed": "198 mph",
+        "Engine Capacity": "2,981 cc"
+      },
+      "dimensions": {
+        "Height": "1,298 mm",
+        "Length": "4,519 mm",
+        "Width": "1,852 mm"
+      },
+      "economy": {
+        "CO2": "245 g/km",
+        "MPG": "25.4"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "The 911 redefines precision performance for the modern era."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "A daily driver with track-ready performance and signature Porsche luxury."
+      },
+      {
+        "source": "EVO",
+        "quote": "Still the benchmark for sports cars \u2014 thrilling, refined, and beautifully engineered."
+      }
+    ]
+  },
+  {
+    "name": "Porsche 911 GT3 RS (992) Metalic",
+    "slug": "porsche-911-gt3-rs-992-metalic",
+    "year": "2023 (73)",
+    "price": "\u00a3264,950",
+    "color": "PTS Azzuro Thetys Metallic",
+    "mileage": "5,662",
+    "image": "/assets/PorscheCar/Porsche911GT3RS(992)Metalic/main.jpg",
+    "brand": "Porsche",
+    "interior": "Leather & Alcantara",
+    "fuel": "Petrol",
+    "engine": "3.0L Twin-Turbo Flat-6",
+    "transmission": "8-Speed PDK",
+    "bodyStyle": "Coupe",
+    "mainImage": "/assets/PorscheCar/Porsche911GT3RS(992)Metalic/main.jpg",
+    "images": [
+      "/assets/PorscheCar/Porsche911GT3RS(992)Metalic/1.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)Metalic/2.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)Metalic/3.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)Metalic/4.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)Metalic/5.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)Metalic/6.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)Metalic/7.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)Metalic/8.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)Metalic/9.jpg",
+      "/assets/PorscheCar/Porsche911GT3RS(992)Metalic/10.jpg"
+    ],
+    "video": "/assets/PorscheCar/Porsche911GT3RS(992)Metalic/video.mp4",
+    "keyInformation": [
+      "1 Owner From New",
+      "Full Porsche Service History",
+      "Finished in PTS Azzuro Thetys Metallic",
+      "Porsche Warranty Active",
+      "PPF Applied to Front",
+      "UK Supplied"
+    ],
+    "options": [
+      "20/21-Inch RS Spyder Design Wheels",
+      "BOSE\u00ae Surround Sound System",
+      "LED Matrix Headlights with PDLS Plus",
+      "Carbon Fibre Interior Package",
+      "Adaptive Sports Seats Plus (18-way)",
+      "Chrono Package",
+      "Heated Multifunction GT Sports Steering Wheel",
+      "Porsche Crest on Headrests",
+      "Front Axle Lift System",
+      "Reversing Camera with Surround View"
+    ],
+    "overview": "The Porsche 911 continues its legacy as the quintessential sports car with unmatched performance, timeless design, and cutting-edge technology. With precision handling, powerful turbocharged engines, and luxurious features, each variant offers a unique blend of track-focused performance and everyday comfort.",
+    "technicalData": {
+      "performance": {
+        "0-62 MPH": "3.4 secs",
+        "BHP": "473 bhp",
+        "Maximum Speed": "198 mph",
+        "Engine Capacity": "2,981 cc"
+      },
+      "dimensions": {
+        "Height": "1,298 mm",
+        "Length": "4,519 mm",
+        "Width": "1,852 mm"
+      },
+      "economy": {
+        "CO2": "245 g/km",
+        "MPG": "25.4"
+      }
+    },
+    "journalistReviews": [
+      {
+        "source": "Top Gear",
+        "quote": "The 911 redefines precision performance for the modern era."
+      },
+      {
+        "source": "Car Magazine",
+        "quote": "A daily driver with track-ready performance and signature Porsche luxury."
+      },
+      {
+        "source": "EVO",
+        "quote": "Still the benchmark for sports cars \u2014 thrilling, refined, and beautifully engineered."
+      }
+    ]
+  }
+]
